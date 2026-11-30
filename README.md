@@ -4,7 +4,7 @@
 
 ### AI-Based Network Attack Forecasting from Network Traffic Data
 
-**Smart India Hackathon 2026 · Problem Statement SIH26153 · NTRO**
+
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-LSTM%20World%20Model-EE4C2C?logo=pytorch&logoColor=white)
@@ -14,20 +14,6 @@
 
 </div>
 
----
-
-## 🏷️ Problem statement
-
-| | |
-| :--- | :--- |
-| **Problem Statement ID** | SIH26153 |
-| **Title** | AI-based Network Attack Forecasting from Network Traffic Data |
-| **Organization** | National Technical Research Organisation (NTRO) |
-| **Theme** | Blockchain & Cybersecurity |
-| **Category** | Software |
-| **Team** | Ninja · Team ID 143440 |
-
----
 
 ## 📌 Overview
 
