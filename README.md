@@ -365,6 +365,6 @@ Full list: http://127.0.0.1:8080/docs while the backend is running.
 
 <div align="center">
 
-Built for **Smart India Hackathon 2026** · PS **SIH26153** (NTRO) · Team Ninja
+
 
 </div>
